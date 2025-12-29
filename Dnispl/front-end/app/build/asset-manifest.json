@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/static/css/main.98fd98b6.css",
+    "main.js": "/static/js/main.81c973cf.js",
+    "static/media/Rakesh.jpg": "/static/media/Rakesh.fba49bc1d31608b502d6.jpg",
+    "static/media/airtel1.png": "/static/media/airtel1.22a7b8bdf3623578e057.png",
+    "static/media/dit.png": "/static/media/dit.157dfd065cca3e59e4c5.png",
+    "static/media/logo.png": "/static/media/logo.7b71871e68be2467d5a3.png",
+    "static/media/Tech-M1.png": "/static/media/Tech-M1.9cf7ce0e56c622c422c5.png",
+    "static/media/JCB.jpg": "/static/media/JCB.898d4eba70dc27cca409.jpg",
+    "static/media/Kyndryl.png": "/static/media/Kyndryl.3e823d82bbb46b2ecf84.png",
+    "index.html": "/index.html",
+    "main.98fd98b6.css.map": "/static/css/main.98fd98b6.css.map",
+    "main.81c973cf.js.map": "/static/js/main.81c973cf.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.98fd98b6.css",
+    "static/js/main.81c973cf.js"
+  ]
+}

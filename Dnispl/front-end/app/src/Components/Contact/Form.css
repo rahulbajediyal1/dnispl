@@ -1,0 +1,141 @@
+/* PAGE WRAPPER */
+.contact-page {
+  background: #ffffff;
+}
+
+/* 1️⃣ FULL-WIDTH CONTACT INFO BAR (100% WIDTH) */
+.contact-info-section {
+  width: 100%;
+  background: #e8f2ff;        /* light blue */
+  padding: 50px 40px;
+}
+
+.contact-info-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-title {
+  font-size: 36px;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.contact-subtitle {
+  font-size: 18px;
+  color: #475569;
+  max-width: 650px;
+  margin: 0 auto 20px auto;
+}
+
+.contact-details-box {
+  padding: 20px 24px;
+  background: #ffffff;
+  border-radius: 12px;
+  display: inline-block;
+  text-align: left;
+  line-height: 1.7;
+  font-size: 16px;
+  border: 1px solid #d4e4ff;
+}
+
+/* 2️⃣ MAP + FORM TWO COLUMN SECTION */
+.contact-two-column {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  padding: 40px;              /* inner padding for map+form area */
+}
+
+/* LEFT COLUMN */
+.contact-left {
+  flex: 1;
+}
+
+/* RIGHT COLUMN */
+.contact-right {
+  flex: 1;
+}
+
+/* Map */
+.map-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 12px 0;
+}
+
+.map-container {
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  /* height: 40rem; */
+}
+
+/* Contact Form */
+.contact-form-section {
+  background: #f8fafc;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.04);
+}
+
+.form-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.contact-form {
+  display: grid;
+  gap: 18px;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 5px;
+  display: block;
+  color: #334155;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  font-size: 16px;
+}
+
+.form-group textarea {
+  height: 140px;
+  resize: none;
+}
+
+.contact-btn {
+  padding: 14px;
+  background: #2563eb;
+  color: #fff;
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+}
+
+.contact-btn:hover {
+  background: #1e40af;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .contact-two-column {
+    flex-direction: column;
+    padding: 24px;
+  }
+
+  .contact-info-section {
+    padding: 40px 20px;
+  }
+}

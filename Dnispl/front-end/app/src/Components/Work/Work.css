@@ -1,0 +1,161 @@
+/* Base Styles */
+.work-page-container {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* --------------------
+   Hero Section
+   -------------------- */
+.work-hero-section {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #e0f7fa, #b2ebf2); /* Light, attractive background */
+    border-radius: 15px;
+    margin-bottom: 40px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.work-hero-section h1 {
+    font-size: 3em;
+    color: #00796b;
+    margin-bottom: 10px;
+    /* Attractive text animation placeholder */
+    /* animation: fadeInDown 1s ease-out; */
+}
+
+/* --------------------
+   Sections and Grid
+   -------------------- */
+.work-section {
+    padding: 40px 0;
+    margin-bottom: 40px;
+    border-bottom: 1px solid #eee;
+}
+
+.work-section h2 {
+    font-size: 2.2em;
+    color: #004d40;
+    text-align: center;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.work-section h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #00796b;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+/* --------------------
+   Process Card
+   -------------------- */
+.process-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-left: 5px solid #00796b;
+    
+    /* Initially hidden for scroll-based animation */
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.process-card:hover {
+    transform: translateY(-5px); /* Lift effect on hover */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card-icon {
+    font-size: 2.5em;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.card-title {
+    color: #004d40;
+    font-size: 1.4em;
+    margin-bottom: 10px;
+}
+
+/* Specific Card Styling (Optional) */
+.delivery-card { border-left-color: #ffb300; }
+.networking-card { border-left-color: #1e88e5; }
+
+/* --------------------
+   Delivery Flow Chart
+   -------------------- */
+.delivery-flow-chart {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    background: #f4fcfc;
+    border-radius: 10px;
+}
+
+/* --------------------
+   Final Step (List)
+   -------------------- */
+.final-step ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.final-step li {
+    background: #e0f2f1;
+    padding: 15px 20px;
+    border-radius: 8px;
+    font-size: 1.1em;
+    border-left: 5px solid #004d40;
+    transition: background-color 0.2s;
+    
+    /* Animation: slide in from right */
+    opacity: 0;
+    transform: translateX(20px);
+}
+
+/* --------------------
+   ANIMATION PLACEHOLDER
+   -------------------- */
+
+/* Keyframe for a subtle fade-in-up effect */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translate3d(0, 40px, 0);
+    }
+    to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+/* Class to be dynamically added when element is in view (e.g., using Intersection Observer) */
+.process-card.animate-in,
+.final-step li.animate-in {
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+/* Example: Staggered animation */
+.process-card:nth-child(1).animate-in { animation-delay: 0s; }
+.process-card:nth-child(2).animate-in { animation-delay: 0.15s; }
+.process-card:nth-child(3).animate-in { animation-delay: 0.3s; }
+/* ... and so on for all elements */

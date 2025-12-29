@@ -1,0 +1,80 @@
+.app-page {
+    background-color: #0f172a; /* Dark professional theme */
+    color: #f8fafc;
+    font-family: 'Inter', sans-serif;
+}
+
+.app-hero {
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at top right, #3b82f6, #1e3a8a, #0f172a);
+    text-align: center;
+    clip-path: ellipse(150% 100% at 50% 0%);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    position: relative;
+}
+
+/* Graphic Design Element: Floating Blob */
+.graphic-blob {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(147, 51, 234, 0.2));
+    filter: blur(60px);
+    border-radius: 50%;
+    z-index: 0;
+    animation: float 10s infinite alternate;
+}
+
+@keyframes float {
+    from { transform: translate(0, 0); }
+    to { transform: translate(50px, 100px); }
+}
+
+.detail-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px); /* Glassmorphism effect */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 24px;
+    transition: 0.4s;
+}
+
+.detail-card:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateY(-10px);
+}
+
+.icon-box {
+    font-size: 3rem;
+    color: #60a5fa;
+    margin-bottom: 20px;
+}
+
+.step-num {
+    font-size: 3rem;
+    font-weight: 900;
+    background: linear-gradient(#3b82f6, #9333ea);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    opacity: 0.4;
+}
+
+/* Reveal Animation */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 0.8s ease-out;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
